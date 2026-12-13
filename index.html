@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERSONAL PORTFOLIO</title>
+    <link rel="stylesheet"  type="text/css" href="style.css">
+</head>
+<body>
+    <!--Header section start-->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Monika</a>
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">skills</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#project">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-btn">☰</button>
+        </nav>
+    </header>
+            <section id="home" class="hero">
+                <div class="hero-content">
+                    <h1>Hello,I Am Monika!</h1>
+                    <p>
+                        Welcome to my personal portfolio!
+                        I am passionate about programming,technology and creating innovative solutions.
+                        I enjoy learning new technologies and developing my skills in software development.</p>
+                </div> 
+            </section>
+    <!--about me section start-->               
+        <section id="about" class="about-me">
+            <h2>About Me</h2>
+            <div class="about-me-grid">
+                <div class="about-me-item">
+                    <h3>👩‍💻Who Am I?</h3>
+                    <p>
+                        Hello! I am Monika, a Computer Science and Engineering student.
+                        I'm passionate about programming,technology,and software development.
+                        I enjoy learning new things and improving my technical skills.
+                         </p>
+                </div>
+                <div class="about-me-item">
+                    <h3>👩‍🎓My Technical Skills</h3>
+                    <p>
+                        I have basic knowledge of programming  language such as python,c,java, and c++.
+                        I am also learning HTML,CSS and JavaScript to develop my web development skills.</p>
+                
+                </div>
+                <div class="about-me-item">
+                    <h3>🎯My Career Goals</h3>
+                    <p>
+                        My goal is to become a skilled software developer.
+                        I want to gain practical experience,learn new technologies,and create innovative projects that solve real world problems.</p>
+                </div>
+          </div>
+        </section>
+    <!--About me section end-->
+    <!--Skills section start-->
+        <section id="skills" class="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skills-item">
+                    <h3>📓Programming Languages</h3>
+                    <ul>
+                        <li>C</li>
+                        <li>Java</li>
+                        <li>Python</li>
+                    </ul>
+
+                </div>
+                <div class="skills-item">
+                    <h3>👩‍💻Web Development</h3>
+                    <ul>
+                        <li>HTML</li> 
+                        <li>CSS</li> 
+                        <li>JavaScript</li>
+
+                    </ul>
+                </div>
+                <div class="skills-item">
+                    <h3>✨Soft Skills</h3>
+                    <ul>
+                       <li>Communication</li>
+                       <li>Teamwork</li>
+                       <li>Problem Solving</li>
+                       <li>Quick Learning</li> 
+
+                    </ul>
+                </div>
+            </div>
+        </section> 
+    <!--Skills section end -->
+    <!-- Resume section start -->
+        <section id="resume" class="resume">
+            <h2>Resume</h2>
+            <p>Explore my resume to know more about my education and skills.</p>
+            <a href="documents/resume.pdf" download>Download Resume</a>
+        </section>
+    <!-- Resume section end -->
+    <!-- Project section start -->
+        <section id="project" class="project">
+            <h2>Project</h2>
+            <h3>AI Resume Screener</h3>
+            <ul>
+                <li>AI-based resume screening project</li>
+                <li>Analyzes resumes based on job descriptions</li>
+                <li>Display ATS score and skill matching percentage</li>
+                <li>technologies:HTML,CSS,JavaScript,Bootstrap,AI</li>
+            </ul>
+            <h3>Hybrid Moto Alert</h3>
+            <ul>
+                <li>Accident alert and blind assistance system</li>
+                <li>Uses sensors and GPS technology</li>
+                <li>Technologies:ESP32,MPU6050,Neo-6M,GPS,IoT</li>
+            </ul>
+        </section>
+    <!-- Project section end -->
+    <!-- Contact section start -->
+        <section id="contact" class="contact-form">
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+            <input type="text" name="name" id="name" placeholder="Your Name" required>
+            <input type="email" name="email" id="email" placeholder="Your Email" required>
+            <textarea name="message" id="Message" placeholder="Your Message" rows="3" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+   <!-- Contact section end -->
+   <!-- Footer section start -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; <span id="year"></span> Monika. All rights reserved.</p>
+        </div>
+    </footer>
+   <!-- Footer section end -->
+    <script
+    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
